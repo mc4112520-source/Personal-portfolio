@@ -1,0 +1,384 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+}
+
+body {
+  background-image: url(new\ black.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  height: 60px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  border-bottom: 2px solid white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: rgba(0,0,0,0.7);
+  z-index: 1000;
+}
+.nav{ 
+  display: flex;
+  gap: 50px;
+}
+.opt {
+  padding: 0 15px;
+  font-size: 30px;
+}
+.navbar a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+.navbar a:hover {
+  color: yellow;
+}
+
+/* Intro */
+.myintro {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  height: 700px;
+
+}
+#intro {
+  text-align: center;
+}
+#intro h2 {
+  font-size: 80px;
+}
+#Manmohan {
+  font-size: 130px;
+  color: yellow;
+}
+#pic{
+  height: 500px;
+  width: 500px;
+  border-radius: 50%;
+  border: 9px solid yellow;
+  transition: 0.5s;
+  /* background-image: url(Picsart_25-09-28_13-59-00-704.png); */
+  background-size: cover;
+  overflow: hidden;
+}
+#pic img{
+  height: 900px;
+
+}
+
+
+#pic:hover {
+  transform: scale(1.1);
+}
+
+/* About */
+.about-box{ align-content: center;
+  height: 700px;
+}
+.about-me {
+  max-width: 1180px;
+  font-style: italic;
+  margin: 0px auto;
+  padding: 20px;
+  background: url(gray.jpeg) center/cover;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+  font-size: 35px;
+}
+
+
+/* Skills */
+.skills-box{
+  align-content: center;
+  height: 700px;
+}
+.box {
+  max-width: 1200px;
+  margin: 50px auto;
+  border-radius: 10px;
+  background: url(skbg.jpeg) center/cover ;
+  padding: 20px;
+}
+.skills-row {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.skills-row2 {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 20px 0;
+  margin-right: 100px;
+  margin-top: 50px;
+}
+.skills1 img {
+  height: 130px;
+  transition: 0.5s;
+   animation: scaleMove 2s infinite ease-in-out;
+}
+.skills1 img:hover {
+  transform: scale(1.1);
+}
+#my-skills{
+  color: white;
+  position: relative;
+  font-size: 50px;
+}
+#react{
+animation:rotateBorder 15s linear infinite ;
+}
+@keyframes scaleMove {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.2); } /* thoda bada */
+  100% { transform: scale(1); }
+}
+
+/* Table */
+.edu-box{
+  align-content: center;
+  height: 700px;
+}
+table {
+  width: 90%;
+  border-collapse: collapse;
+  margin: 40px auto;
+  font-size: 18px;
+  background-color: rgba(255,255,255,0.9);
+  color: black;
+  border-radius: 8px;
+  overflow: hidden;
+}
+th, td {
+  border: 1px solid black;
+  padding: 40px;
+  text-align: center;
+}
+caption {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: yellow;
+}
+
+/* Contact */
+.contact-box{
+  align-content: center;
+  height: 700px;
+}
+.contact {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+#cnt {
+  margin: 15px auto;
+}
+#email, #whatsapp {
+  width: 80%;
+  max-width: 400px;
+  padding: 12px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  transition: 0.5s;
+}
+#whatsapp:hover{
+  transform: scale(1.2);
+}
+#email:hover{
+  transform: scale(1.2);
+}
+#email { background-color: rgb(254, 148, 148); }
+#whatsapp { background-color: rgb(41, 250, 41); }
+#pn {
+  font-size: 22px;
+  padding: 12px;
+  width: 80%;
+  max-width: 400px;
+  border-radius: 8px;
+  color: white;
+  transition: 0.5s;
+  background-color: rgb(109, 109, 255);
+}
+#pn:hover{
+  transform: scale(1.2);
+}
+#top{
+  height: 40px;
+  width: 150px;
+  border-radius: 10px;
+  position: relative;
+  left: 640px;
+  font-size: large;
+  background-color: aqua;
+  cursor: pointer;
+  animation: moveLeftRight 2s infinite alternate ease-in-out;
+  
+}
+@keyframes moveLeftRight {
+  from {
+    transform: translateX();
+  }
+  to {
+    transform: translateX(100px);
+  }
+}
+
+@keyframes rotateBorder {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Responsive Design */
+
+/* Tablets (max-width: 1024px) */
+@media screen and (max-width: 1024px) {
+  .nav {
+    gap: 10px;
+  }
+  .opt {
+    font-size: 10px;
+  }
+  #intro h2 {
+    font-size: 30px;
+  }
+  #Manmohan {
+    font-size: 40px;
+  }
+  #pic {
+    height: 200px;
+    width: 200px;
+  }
+  .about-me, .box, .contact {
+    font-size: 25px;
+    padding: 10px;
+  }
+  
+  table {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    height: auto;
+    padding: 10px;
+  }
+  .nav {
+    /* flex-direction: column; */
+    gap: 15px;
+    align-items: center;
+  }
+  .opt {
+    font-size: 20px;
+    padding: 5px 0;
+  }
+  .myintro {
+    flex-direction: column;
+    height: auto;
+    padding: 40px 10px;
+  }
+  #intro h2 {
+    font-size: 35px;
+  }
+  #Manmohan {
+    font-size: 60px;
+  }
+  #pic {
+    height: 220px;
+    width: 220px;
+    margin-top: 20px;
+  }
+  .about-me {
+    font-size: 20px;
+  }
+  .skills-row, .skills-row2 {
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+  }
+  .skills1 img {
+    height: 90px;
+    margin: 10px 0;
+  }
+  table {
+    width: 100%;
+    font-size: 14px;
+  }
+  th, td {
+    padding: 15px;
+  }
+  #email, #whatsapp, #pn {
+    font-size: 18px;
+    width: 100%;
+  }
+  #top {
+    left: auto;
+    margin: 20px auto;
+    display: block;
+  }
+}
+
+/* Small Mobiles (max-width: 480px) */
+@media screen and (max-width: 480px) {
+  #intro h2 {
+    font-size: 25px;
+  }
+  #Manmohan {
+    font-size: 40px;
+  }
+  #pic {
+    height: 180px;
+    width: 180px;
+  }
+  .about-me {
+    font-size: 18px;
+    padding: 10px;
+  }
+  .skills1 img {
+    height: 70px;
+  }
+  caption {
+    font-size: 28px;
+  }
+  th, td {
+    padding: 10px;
+    font-size: 12px;
+  }
+  #email, #whatsapp, #pn {
+    font-size: 16px;
+    padding: 10px;
+  }
+  
+  #pic{
+    margin-top: 40px;
+    width: 400px;
+    height: 400px;
+  }
+}
